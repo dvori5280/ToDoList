@@ -1,6 +1,6 @@
 import axios from 'axios';
 
-axios.defaults.baseURL = "http://localhost:5194";
+axios.defaults.baseURL = process.env.REACT_APP_API_URL;
 
 export default {
   getTasks: async () => {
