@@ -10,8 +10,8 @@ export default {
 
   addTask: async(name)=>{
     console.log('addTask', name)
-    const result = axios.post(`/items`,{
-      name: "לקנות לחם",
+    const result =await axios.post(`/items`,{
+      name: name,
       isComplete: false
     });   
     return result.data;
